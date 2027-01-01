@@ -1,6 +1,6 @@
 # fx-provider-anyrouter
 
-Use [AnyRouter](https://anyrouter.dev) as a provider in [fx](https://fx.sh) ([libfx](https://fx.sh/docs/lib)) with one line. AnyRouter is an OpenAI-compatible gateway; fx agents can run on any OpenAI Chat Completions server through a custom provider. This package is that provider, ready to paste into `createFxAgent`.
+Use [AnyRouter](https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=fx-provider-anyrouter) as a provider in [fx](https://fx.sh) ([libfx](https://fx.sh/docs/lib)) with one line. AnyRouter is an OpenAI-compatible gateway; fx agents can run on any OpenAI Chat Completions server through a custom provider. This package is that provider, ready to paste into `createFxAgent`.
 
 ## Install
 
@@ -28,7 +28,7 @@ for await (const event of turn) {
 }
 ```
 
-Get a key at https://anyrouter.dev and set `ANYROUTER_API_KEY` in the environment. `anyrouterCredentials()` reads it when fx calls `credentials()` for the turn, in whichever process runs it, and returns `{ apiKey }`. No key is stored in your code, logged, or committed.
+Get a key at [https://anyrouter.dev](https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=fx-provider-anyrouter) and set `ANYROUTER_API_KEY` in the environment. `anyrouterCredentials()` reads it when fx calls `credentials()` for the turn, in whichever process runs it, and returns `{ apiKey }`. No key is stored in your code, logged, or committed.
 
 If you want the `FxCustomProvider` shape directly:
 

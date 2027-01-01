@@ -81,7 +81,7 @@ export function anyrouterCredentials(): (
     const apiKey = process.env.ANYROUTER_API_KEY;
     if (!apiKey) {
       throw new Error(
-        `ANYROUTER_API_KEY is not set (provider "${provider}"). Get a key at https://anyrouter.dev and export it.`,
+        `ANYROUTER_API_KEY is not set (provider "${provider}"). Get a key at https://anyrouter.dev/?utm_source=sdk&utm_medium=error&utm_campaign=fx-provider-anyrouter and export it.`,
       );
     }
     return { apiKey };
